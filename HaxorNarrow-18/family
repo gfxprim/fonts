@@ -1,0 +1,19 @@
+family         Haxor
+subfamily      Narrow
+ascent         15
+descent        3
+line_gap       0
+
+em             18
+x_height       9
+cap_height     12
+ch_width       9
+
+underline      -2 1
+strikethrough  4 1
+overline       16 1
+
+default_glyph  U+003F
+license        LGPL-2.1-or-later
+
+author         2009-2026 Cyril Hrubis <metan@ucw.cz>

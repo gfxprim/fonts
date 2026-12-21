@@ -1,0 +1,19 @@
+family         Haxor
+subfamily      Symbols
+ascent         11
+descent        2
+line_gap       0
+
+em             13
+x_height       0
+cap_height     0
+ch_width       0
+
+underline      0 1
+strikethrough  0 1
+overline       0 1
+
+default_glyph  U+003F
+license        LGPL-2.1-or-later
+
+author         2026 Cyril Hrubis <metan@ucw.cz>

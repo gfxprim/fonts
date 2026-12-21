@@ -1,0 +1,549 @@
+variant   regular
+parent    mono
+spacing   proportional
+
+glyph U+0021 '!'
+advance 4
+shift -2,0
+
+glyph U+0027 '''
+advance 5
+shift -1,0
+
+glyph U+0028 '('
+advance 5
+shift -1,0
+
+glyph U+0029 ')'
+advance 5
+shift -1,0
+
+glyph U+002C ','
+advance 5
+shift -1,0
+
+glyph U+002E '.'
+advance 5
+shift -1,0
+
+glyph U+002F '/'
+advance 7
+
+glyph U+0030 '0'
+advance 7
+
+glyph U+0031 '1'
+advance 5
+shift -1,0
+
+glyph U+0032 '2'
+advance 6
+shift -1,0
+
+glyph U+0033 '3'
+advance 6
+shift -1,0
+
+glyph U+0034 '4'
+advance 7
+shift -1,0
+
+glyph U+0035 '5'
+advance 6
+shift -1,0
+
+glyph U+0036 '6'
+advance 6
+shift -1,0
+
+glyph U+0037 '7'
+advance 6
+shift -1,0
+
+glyph U+0038 '8'
+advance 6
+shift -1,0
+
+glyph U+0039 '9'
+advance 6
+shift -1,0
+
+glyph U+003A ':'
+advance 5
+shift -1,0
+
+glyph U+003B ';'
+advance 5
+shift -1,0
+
+glyph U+003C '<'
+advance 6
+
+glyph U+003D '='
+advance 7
+
+glyph U+003E '>'
+advance 6
+
+glyph U+003F '?'
+advance 7
+
+glyph U+0040 '@'
+advance 7
+
+glyph U+0041 'A'
+advance 6
+
+glyph U+0042 'B'
+advance 6
+
+glyph U+0043 'C'
+advance 6
+
+glyph U+0044 'D'
+advance 6
+
+glyph U+0045 'E'
+advance 6
+
+glyph U+0046 'F'
+advance 6
+
+glyph U+0047 'G'
+advance 6
+
+glyph U+0048 'H'
+advance 6
+
+glyph U+0049 'I'
+advance 5
+
+glyph U+004A 'J'
+advance 6
+
+glyph U+004B 'K'
+advance 6
+
+glyph U+004C 'L'
+advance 6
+
+glyph U+004D 'M'
+advance 6
+
+glyph U+004E 'N'
+advance 6
+
+glyph U+004F 'O'
+advance 6
+
+glyph U+0050 'P'
+advance 6
+
+glyph U+0051 'Q'
+advance 6
+
+glyph U+0052 'R'
+advance 6
+
+glyph U+0053 'S'
+advance 6
+
+glyph U+0054 'T'
+advance 6
+
+glyph U+0055 'U'
+advance 6
+
+glyph U+0056 'V'
+advance 6
+
+glyph U+0058 'X'
+advance 6
+
+glyph U+0059 'Y'
+advance 6
+
+glyph U+005A 'Z'
+advance 6
+
+glyph U+005B '['
+advance 4
+shift -1,0
+
+glyph U+005C '\'
+advance 7
+
+glyph U+005D ']'
+advance 4
+shift -1,0
+
+glyph U+005E '^'
+advance 6
+shift -1,0
+
+glyph U+005F '_'
+advance 7
+
+glyph U+0060 '`'
+advance 7
+
+glyph U+0061 'a'
+advance 6
+
+glyph U+0062 'b'
+advance 6
+
+glyph U+0063 'c'
+advance 6
+
+glyph U+0064 'd'
+advance 6
+
+glyph U+0065 'e'
+advance 6
+
+glyph U+0066 'f'
+advance 6
+
+glyph U+0067 'g'
+advance 7
+
+glyph U+0068 'h'
+advance 6
+
+glyph U+0069 'i'
+   |..##..|
+   |......|
+   |......|
+   |####..|
+   |..##..|
+   |..##..|
+   |..##..|
+   |..##..|
+   |..##..|
+   |..##..|
+  _|######|
+    ^-------^
+
+glyph U+006A 'j'
+   |......##|
+   |........|
+   |........|
+   |....####|
+   |......##|
+   |......##|
+   |......##|
+   |......##|
+   |......##|
+   |......##|
+  _|......##|
+   |......##|
+   |######..|
+    ----^-----^
+
+glyph U+006B 'k'
+advance 6
+
+glyph U+006C 'l'
+   |####..|
+   |..##..|
+   |..##..|
+   |..##..|
+   |..##..|
+   |..##..|
+   |..##..|
+   |..##..|
+   |..##..|
+   |..##..|
+  _|######|
+    ^-------^
+
+glyph U+006D 'm'
+advance 6
+
+glyph U+006E 'n'
+advance 6
+
+glyph U+006F 'o'
+advance 6
+
+glyph U+0070 'p'
+advance 6
+
+glyph U+0071 'q'
+advance 6
+
+glyph U+0072 'r'
+advance 6
+shift -1,0
+
+glyph U+0073 's'
+advance 6
+
+glyph U+0074 't'
+advance 6
+
+glyph U+0075 'u'
+advance 6
+
+glyph U+0076 'v'
+advance 6
+
+glyph U+0077 'w'
+advance 6
+
+glyph U+0078 'x'
+advance 6
+
+glyph U+0079 'y'
+advance 6
+
+glyph U+007A 'z'
+advance 6
+
+glyph U+007B '{'
+advance 4
+shift -2,0
+
+glyph U+007C '|'
+advance 2
+shift -3,0
+
+glyph U+007D '}'
+advance 4
+shift -3,0
+
+glyph U+00A1 '¡'
+advance 3
+shift -2,0
+
+glyph U+00A2 '¢'
+advance 6
+
+glyph U+00A3 '£'
+advance 7
+
+glyph U+00E0 'à'
+advance 6
+
+glyph U+00E1 'á'
+advance 6
+
+glyph U+00E2 'â'
+advance 6
+
+glyph U+00E3 'ã'
+   |..##......|
+   |....##....|
+   |..........|
+   |..######..|
+   |##......##|
+   |........##|
+   |..########|
+   |##......##|
+   |##......##|
+   |##....####|
+  _|..####..##|
+    ^-----------^
+
+glyph U+00E4 'ä'
+advance 6
+
+glyph U+00E5 'å'
+advance 6
+
+glyph U+00EC 'ì'
+   |..##..|
+   |......|
+   |......|
+   |####..|
+   |..##..|
+   |..##..|
+   |..##..|
+   |..##..|
+   |..##..|
+   |..##..|
+  _|######|
+    ^---------------^
+
+glyph U+00ED 'í'
+   |....##|
+   |..##..|
+   |......|
+   |####..|
+   |..##..|
+   |..##..|
+   |..##..|
+   |..##..|
+   |..##..|
+   |..##..|
+  _|######|
+    ^---------------^
+
+glyph U+00EE 'î'
+   |..##..|
+   |##..##|
+   |......|
+   |####..|
+   |..##..|
+   |..##..|
+   |..##..|
+   |..##..|
+   |..##..|
+   |..##..|
+  _|######|
+    ^---------------^
+
+glyph U+00EF 'ï'
+   |..##..|
+   |......|
+   |......|
+   |####..|
+   |..##..|
+   |..##..|
+   |..##..|
+   |..##..|
+   |..##..|
+   |..##..|
+  _|######|
+    ^---------------^
+
+glyph U+0101 'ā'
+advance 6
+
+glyph U+0103 'ă'
+advance 6
+
+glyph U+0105 'ą'
+advance 6
+
+glyph U+0129 'ĩ'
+   |..##..|
+   |......|
+   |......|
+   |####..|
+   |..##..|
+   |..##..|
+   |..##..|
+   |..##..|
+   |..##..|
+   |..##..|
+  _|######|
+    ^---------------^
+
+glyph U+012B 'ī'
+   |..##..|
+   |......|
+   |......|
+   |####..|
+   |..##..|
+   |..##..|
+   |..##..|
+   |..##..|
+   |..##..|
+   |..##..|
+  _|######|
+    ^---------------^
+
+glyph U+012D 'ĭ'
+   |..##..|
+   |......|
+   |......|
+   |####..|
+   |..##..|
+   |..##..|
+   |..##..|
+   |..##..|
+   |..##..|
+   |..##..|
+  _|######|
+    ^---------------^
+
+glyph U+012F 'į'
+   |..##..|
+   |......|
+   |......|
+   |####..|
+   |..##..|
+   |..##..|
+   |..##..|
+   |..##..|
+   |..##..|
+   |..##..|
+  _|######|
+    ^---------------^
+
+glyph U+0135 'ĵ'
+   |........##|
+   |..........|
+   |..........|
+   |......####|
+   |........##|
+   |........##|
+   |........##|
+   |........##|
+   |........##|
+   |........##|
+  _|........##|
+   |##......##|
+   |########..|
+    ^---------------^
+
+glyph U+013A 'ĺ'
+   |..##..|
+   |##....|
+   |......|
+   |####..|
+   |..##..|
+   |..##..|
+   |..##..|
+   |..##..|
+   |..##..|
+   |..##..|
+   |..##..|
+   |..##..|
+   |..##..|
+  _|######|
+    ^---------------^
+
+glyph U+013C 'ļ'
+   |####..|
+   |..##..|
+   |..##..|
+   |..##..|
+   |..##..|
+   |..##..|
+   |..##..|
+   |..##..|
+   |..##..|
+   |..##..|
+  _|######|
+    ^---------------^
+
+glyph U+013E 'ľ'
+   |....####|
+   |......##|
+   |######..|
+   |..##....|
+   |..##....|
+   |..##....|
+   |..##....|
+   |..##....|
+   |..##....|
+   |..##....|
+   |..##....|
+   |..##....|
+  _|######..|
+    ^---------------^
+
+glyph U+0155 'ŕ'
+shift -1,0
+
+glyph U+0157 'ŗ'
+shift -1,0
+
+glyph U+0159 'ř'
+shift -1,0
+
+glyph U+1E59 'ṙ'
+shift -1,0

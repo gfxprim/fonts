@@ -1,0 +1,4 @@
+variant   bold
+parent    regular
+spacing   proportional
+derive    embolden
