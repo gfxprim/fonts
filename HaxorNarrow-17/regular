@@ -545,5 +545,107 @@ shift -1,0
 glyph U+0159 'ř'
 shift -1,0
 
+glyph U+0391 'Α'
+advance 6
+
+glyph U+0392 'Β'
+advance 6
+
+glyph U+0395 'Ε'
+advance 6
+
+glyph U+0396 'Ζ'
+advance 6
+
+glyph U+0397 'Η'
+advance 6
+
+glyph U+0399 'Ι'
+advance 5
+
+glyph U+039A 'Κ'
+advance 6
+
+glyph U+039C 'Μ'
+advance 6
+
+glyph U+039D 'Ν'
+advance 6
+
+glyph U+039F 'Ο'
+advance 6
+
+glyph U+03A1 'Ρ'
+advance 6
+
+glyph U+03A4 'Τ'
+advance 6
+
+glyph U+03A5 'Υ'
+advance 6
+
+glyph U+03A7 'Χ'
+advance 6
+
+glyph U+03BF 'ο'
+advance 6
+
+glyph U+0405 'Ѕ'
+advance 6
+
+glyph U+0406 'І'
+advance 5
+
+glyph U+0408 'Ј'
+advance 6
+
+glyph U+0410 'А'
+advance 6
+
+glyph U+0412 'В'
+advance 6
+
+glyph U+0415 'Е'
+advance 6
+
+glyph U+041D 'Н'
+advance 6
+
+glyph U+041E 'О'
+advance 6
+
+glyph U+0420 'Р'
+advance 6
+
+glyph U+0421 'С'
+advance 6
+
+glyph U+0422 'Т'
+advance 6
+
+glyph U+0430 'а'
+advance 6
+
+glyph U+0435 'е'
+advance 6
+
+glyph U+043E 'о'
+advance 6
+
+glyph U+0440 'р'
+advance 6
+
+glyph U+0441 'с'
+advance 6
+
+glyph U+0443 'у'
+advance 6
+
+glyph U+0445 'х'
+advance 6
+
+glyph U+0455 'ѕ'
+advance 6
+
 glyph U+1E59 'ṙ'
 shift -1,0
