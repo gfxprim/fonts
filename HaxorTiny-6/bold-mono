@@ -1,0 +1,5 @@
+variant   bold-mono
+parent    mono
+spacing   mono
+derive    none
+advance   4

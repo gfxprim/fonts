@@ -1,0 +1,19 @@
+family         Haxor
+subfamily      Tiny
+ascent         5
+descent        1
+line_gap       0
+
+em             6
+x_height       3
+cap_height     5
+ch_width       4
+
+underline      0 1
+strikethrough  2 1
+overline       6 1
+
+default_glyph  U+003F
+license        LGPL-2.1-or-later
+
+author         2026 Cyril Hrubis <metan@ucw.cz>
