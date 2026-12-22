@@ -1,0 +1,165 @@
+variant   regular
+parent    mono
+spacing   proportional
+
+glyph U+0021 '!'
+advance 3
+
+glyph U+0027 '''
+advance 3
+
+glyph U+0028 '('
+advance 3
+shift -1,0
+
+glyph U+0029 ')'
+advance 3
+shift -1,0
+
+glyph U+002C ','
+advance 3
+
+glyph U+002E '.'
+advance 3
+
+glyph U+0031 '1'
+   |..##|
+   |####|
+   |..##|
+   |..##|
+  _|..##|
+    ^-----^
+
+glyph U+003A ':'
+advance 3
+
+glyph U+003B ';'
+advance 3
+
+glyph U+0049 'I'
+   |##|
+   |##|
+   |##|
+   |##|
+  _|##|
+    ^---^
+
+glyph U+005B '['
+advance 3
+
+glyph U+005D ']'
+advance 3
+shift -1,0
+
+glyph U+0060 '`'
+advance 3
+
+glyph U+0069 'i'
+   |##|
+   |..|
+   |##|
+   |##|
+  _|##|
+    ^---^
+
+glyph U+006A 'j'
+   |..##|
+   |....|
+   |..##|
+   |..##|
+  _|..##|
+   |##..|
+    ^-----^
+
+glyph U+006C 'l'
+   |##..|
+   |##..|
+   |##..|
+   |##..|
+  _|..##|
+    ^-----^
+
+glyph U+007C '|'
+advance 3
+
+glyph U+00A1 '¡'
+advance 3
+
+glyph U+00A6 '¦'
+advance 3
+
+glyph U+00B4 '´'
+advance 3
+shift -1,0
+
+glyph U+00B7 '·'
+advance 3
+
+glyph U+00B8 '¸'
+advance 3
+shift -1,0
+
+glyph U+00B9 '¹'
+   |..##|
+   |####|
+   |..##|
+   |..##|
+  _|....|
+    ^-----^
+
+glyph U+0399 'Ι'
+   |##|
+   |##|
+   |##|
+   |##|
+  _|##|
+    ^---^
+
+glyph U+03B9 'ι'
+   |##..|
+   |##..|
+  _|..##|
+    ^-----^
+
+glyph U+0406 'І'
+   |##|
+   |##|
+   |##|
+   |##|
+  _|##|
+    ^---^
+
+glyph U+0456 'і'
+   |##|
+   |..|
+   |##|
+   |##|
+  _|##|
+    ^---^
+
+glyph U+0458 'ј'
+   |..##|
+   |....|
+   |..##|
+   |..##|
+  _|..##|
+   |##..|
+    ^-----^
+
+glyph U+2071 'ⁱ'
+advance 2
+shift -1,0
+
+glyph U+207D '⁽'
+advance 3
+
+glyph U+207E '⁾'
+advance 3
+shift -1,0
+
+glyph U+208D '₍'
+advance 3
+
+glyph U+208E '₎'
+advance 3
+shift -1,0
