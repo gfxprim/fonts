@@ -649,3 +649,24 @@ advance 6
 
 glyph U+1E59 'ṙ'
 shift -1,0
+
+glyph U+20AB '₫'
+advance 7
+
+glyph U+20AC '€'
+advance 7
+
+glyph U+20B4 '₴'
+advance 7
+
+glyph U+20B9 '₹'
+advance 7
+
+glyph U+20BA '₺'
+advance 7
+
+glyph U+20BD '₽'
+advance 7
+
+glyph U+20BF '₿'
+advance 6
