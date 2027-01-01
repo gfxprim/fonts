@@ -3,6 +3,10 @@ parent    mono
 spacing   mono
 derive    embolden
 
+glyph U+2026 '…'
+  _|##..##..##|
+    ^-------------^
+
 glyph U+20A9 '₩'
    |##......##|
    |##......##|
